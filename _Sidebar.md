@@ -4,7 +4,7 @@
 * [视图](https://github.com/MilkerLiu/MKYogaLayout/wiki/%E8%A7%86%E5%9B%BE)
 * [扩展](https://github.com/MilkerLiu/MKYogaLayout/wiki/%E6%89%A9%E5%B1%95)
   * [样式表](https://github.com/MilkerLiu/MKYogaLayout/wiki/%E6%89%A9%E5%B1%95#%E6%A0%B7%E5%BC%8F%E8%A1%A8)
-  * [视图注入](https://github.com/MilkerLiu/MKYogaLayout/wiki/%E6%89%A9%E5%B1%95#%E6%A0%B7%E5%BC%8F%E8%A1%A8)
+  * [视图注入](https://github.com/MilkerLiu/MKYogaLayout/wiki/%E6%89%A9%E5%B1%95#view%E6%B3%A8%E5%85%A5)
   * [数据绑定](https://github.com/MilkerLiu/MKYogaLayout/wiki/%E6%89%A9%E5%B1%95#%E6%A0%B7%E5%BC%8F%E8%A1%A8)
   * [路由代理](https://github.com/MilkerLiu/MKYogaLayout/wiki/%E6%89%A9%E5%B1%95#%E6%A0%B7%E5%BC%8F%E8%A1%A8)
   * [图片代理](https://github.com/MilkerLiu/MKYogaLayout/wiki/%E6%89%A9%E5%B1%95#%E6%A0%B7%E5%BC%8F%E8%A1%A8)
